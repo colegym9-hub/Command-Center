@@ -18,6 +18,18 @@ Don't dictate the plan. **Propose** it and let Cole decide — that's what keeps
 5. Name the small must-dos / guardrail layer (sleep anchor, meals, movement, reading) — not slots, just the day's frame.
 6. Hold the line: if a fourth big slot appears, name the trade and make Cole drop something.
 
+## Re-anchoring to now (late start)
+The normal day assumes a full runway from the 9am wake anchor. Real days don't always cooperate — Cole sleeps in, something comes up, and he doesn't get to the project work until later. When that happens he'll say so in chat with a short keyword: **"start now"** (also reads as "starting now," "day starts now," "late start"). Treat that as an instruction to re-anchor today's plan to the current time.
+
+What re-anchoring means:
+- **The working window now starts at the current chat time, not 9am.** Everything still ahead moves up to begin now; anything already past its window is gone, not crammed back in.
+- **Re-fit, don't just shove.** Recompute the free windows from now to wind-down (~9pm) and re-place the *remaining* slots into them. Keep the order (spine first), keep the buffers, keep the white space.
+- **A shorter day holds fewer slots.** If now-to-wind-down can't fit three real pushes without cramming, drop to two (or one) and say so — name what's being cut and why. This is the energy-over-willpower call from the operating manual, not a failure. Never compress slots to beat the clock; protect the wind-down.
+- **Front-load the spine.** With less runway, the first remaining slot is the highest-priority live one (A.C Media income, Sleep, Content), broken to an embarrassingly small first step so he can move immediately.
+- **Don't move the sleep anchor.** Re-anchoring shifts the work, not bedtime. Wind-down ~9pm and bed ~10 hold; the late start eats slots, not sleep.
+
+This isn't only for the keyword. Any time Cole re-plans mid-day in chat, assume the start of the usable day is *now* — the time he's actually talking to you — not the normal wake anchor.
+
 ## The weekly job
 1. Name the week (one line tied to the current Phase).
 2. Set 3-5 finishable outcomes (results, not activities), tied to the spine + time-sensitive items.

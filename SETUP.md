@@ -13,13 +13,14 @@ One-time setup, ~30-45 min. You do these; the engine runs in the cloud after.
 2. Add every file from this folder (README, `method/`, `routines/`, SETUP).
 
 ## Step 2 — Create the routines
-Create three Claude Code routines. For each, paste the matching prompt file and attach the connectors + this repo.
+Create four Claude Code routines. For each, paste the matching prompt file and attach the connectors + this repo.
 
 | Routine | Prompt file | Schedule | Connectors |
 |---|---|---|---|
 | Morning — Propose & Schedule | `routines/morning-propose.md` | Daily 7:00 AM | repo + Notion + Google Calendar (cwarner2) |
 | Evening — Log & Track | `routines/evening-log.md` | Daily 9:00 PM | repo + Notion |
 | Re-sync | `routines/resync.md` | Manual (run on demand) | repo + Notion + Google Calendar (cwarner2) |
+| Start Now — Re-anchor the day | `routines/start-now.md` | Manual (or just chat "start now") | repo + Notion + Google Calendar (cwarner2) |
 
 ## Step 3 — Authorize connectors
 In Claude Code, connect Notion (grant access to the Command Center page) and Google Calendar for the cwarner2 account. Confirm a test run can read the Projects database and list calendar events.
@@ -33,6 +34,7 @@ Let the morning routine run once. Open Notion, pick your three / confirm, run Re
 ## How you use it day to day
 - **Morning:** open Notion (or read the brief), pick from the candidate menu, tweak. Run Re-sync if you changed anything.
 - **During the day:** work the three. Adjust live by editing Notion, or by chatting in Claude desktop / Claude Code on your phone.
+- **Starting late:** say **"start now"** in chat (or run the Start Now routine). The day re-anchors to the current time — remaining slots move up and re-fit between now and wind-down, dropping one if the shorter day can't hold three.
 - **Night:** check off what got done; the rollups track the week.
 
 ## Reminders baked into the system

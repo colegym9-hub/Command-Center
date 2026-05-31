@@ -27,5 +27,11 @@ Cole keeps his own anchors on the calendar (wake, lunch, wind-down today; more l
 - Offer them only as `CC (suggested):` tentative blocks in sensible windows that Cole can keep or drag.
 - Never place a habit he didn't ask for as a hard event, and never duplicate one he already placed.
 
+## Re-anchoring from "now" (late start)
+When Cole signals a late start in chat (the "start now" keyword — see `planning-method.md`), today's existing `CC:` blocks are stale: they were placed for a day that didn't happen on schedule.
+- Treat the **current time** as the start of the free window. Recompute free windows from now to wind-down (~9pm), not from 9am.
+- You MAY delete and recreate today's blocks to move the remaining work up — but **only** events prefixed `CC:` or `CC (suggested):` and dated today (same rule as Re-sync). Never touch an un-prefixed event; those are Cole's real commitments.
+- Re-place only the slots that still fit before wind-down. If a slot no longer fits, leave it off the calendar and call it out in the summary rather than scheduling past ~9pm.
+
 ## Tuning
 Early runs: be conservative. Cole will edit. Treat his edits as the training signal — if he keeps moving a block, change where you place that kind of work.
