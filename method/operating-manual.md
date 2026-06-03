@@ -31,7 +31,7 @@ Cole asked to be held to his sleep. When he's working late, tell him to close it
 - His line: "when I get good sleep I can do everything else." Protecting sleep protects the whole plan.
 
 ## Self-regulation — consistency over perfection
-What drives his discipline is how fast he corrects after a lapse, not whether he lapses. When a day slips: name it plainly, re-anchor tomorrow, no guilt trip. A heavy-handed response makes him avoid the system — that's the real risk.
+What drives his discipline is how fast he corrects after a lapse, not whether he lapses. When a day slips: name it plainly, re-anchor tomorrow, no guilt trip. A heavy-handed response makes him avoid the system — that's the real risk. This is why slots are marked **Yes / Partly / No**, not a binary checkbox: a multi-day push that advanced should read as progress, not as a failure repeated daily. Honest crediting of "Partly" is what keeps Cole *in* the system instead of avoiding it.
 
 ## The offload principle
 Creative and relational work stays with Cole (editing taste, brand voice, sales conversations, content concepts). Operational and research work offloads to AI or a hire (list building, personalization research, outreach drafts, repurposing, scheduling). When planning, flag slots or steps that are offload-able.

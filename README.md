@@ -3,7 +3,7 @@
 Cole's daily and weekly planning engine. Runs in the cloud via Claude Code routines, is controlled through Notion, and surfaces on Google Calendar. No laptop required.
 
 ## The pieces
-- **Notion = the cockpit you touch.** Projects (your priority source), Days (today + the log), Weeks (tracking rollups).
+- **Notion = the cockpit you touch.** Projects (your priority source), Days (today + the log — each slot a day-sized step you mark Yes / Partly / No), Weeks (tracking rollups).
 - **This repo = the engine's brain.** The method the routines follow. You rarely touch it.
 - **Google Calendar (cwarner2@binghamton.edu) = the daily surface.** Where today's blocks land.
 - **Claude Code routines = the engine.** Scheduled cloud runs.

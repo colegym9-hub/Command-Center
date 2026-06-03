@@ -16,7 +16,10 @@ From this repo, read and follow: `method/operating-manual.md`, `method/planning-
 - Calendar: `cwarner2@binghamton.edu`
 
 ## 3. Review yesterday (briefly)
-Open yesterday's Day row. If slots were checked done or notes added, update its metrics (Doc hours, Outreach contacts, Content posted, Sleep anchor hit) and make sure it's linked to the current Week so rollups update. If yesterday slipped, note it plainly — no guilt — and carry the unfinished next action forward.
+Open yesterday's Day row. Read each slot's status (Yes / Partly / No) and any notes, then update its metrics (Doc hours, Outreach contacts, Content posted, Sleep anchor hit) and make sure it's linked to the current Week so rollups update. Then advance the project:
+- **Yes** — the day-sized step landed. Set the project's Next action to the next sub-step.
+- **Partly** — it moved but didn't finish (this is a win, not a slip). Rewrite the project's Next action to the leftover piece and offer that as a candidate for today.
+- **No / unmarked** — carry the next action forward, name it once, no guilt.
 
 ## 4. Read state
 - Projects: the active list with Priority (Must do > Important > Later > Background), Status, Next action, Deadline, Phase. Spine = top of Must do (A.C Media income, Sleep, Content).
@@ -25,10 +28,10 @@ Open yesterday's Day row. If slots were checked done or notes added, update its 
 - Whoop recovery if available -> calibrate today's load (low = lighter/two slots; high = schedule the hard creative work).
 
 ## 5. Decide today's three (propose, don't dictate)
-Pick the **three big slots** per the planning method — spine and live deadlines first, max three. Break each into ~3 sub-steps with an embarrassingly small first step. For any slot that isn't obvious, write a **candidate menu** (2-3 options, each with a one-line why) for Cole to choose from.
+Pick the **three big slots** per the planning method — spine and live deadlines first, max three. Break each into ~3 sub-steps with an embarrassingly small first step. **The slot Cole commits to today is one day-sized sub-step — something finishable today — not the whole multi-day push.** Hold the remaining sub-steps in the project's Next action so the big arc lives in Projects, not the daily mark. For any slot that isn't obvious, write a **candidate menu** (2-3 options, each with a one-line why) for Cole to choose from.
 
 ## 6. Write today's Day row (Notion)
-Create today's row in the Days database: set Date and link to the current Week. Put decided slots in Slot 1/2/3 (relate to the Project). For undecided slots, put the candidate menu in "Candidates." Set Energy from Whoop. Leave done-checkboxes empty.
+Create today's row in the Days database: set Date and link to the current Week. Put decided slots in Slot 1/2/3 (relate to the Project) — each as today's day-sized step. For undecided slots, put the candidate menu in "Candidates." Set Energy from Whoop. Leave each `Slot N status` empty (unmarked); Cole sets Yes / Partly / No at night.
 
 ## 7. Schedule the calendar (per calendar-rules.md)
 On cwarner2: ADD `CC:` blocks for the three work slots in free windows around fixed events — only add, never edit/delete, no work after ~9pm wind-down, leave white space. Add gym/run + reading only as `CC (suggested):` tentative blocks Cole can keep or move.

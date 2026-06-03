@@ -25,7 +25,7 @@ Create three Claude Code routines. For each, paste the matching prompt file and 
 In Claude Code, connect Notion (grant access to the Command Center page) and Google Calendar for the cwarner2 account. Confirm a test run can read the Projects database and list calendar events.
 
 ## Step 4 — The logging nudge
-Add ONE recurring event on your calendar: "Check off today in Notion," daily ~9:00 PM, with a phone reminder. That's your nudge; the evening routine ingests whatever you checked. (Later, if you want a louder ping, we can wire ntfy.)
+Add ONE recurring event on your calendar: "Mark today in Notion — Yes / Partly / No," daily ~9:00 PM, with a phone reminder. That's your nudge; the evening routine ingests whatever you marked. (Later, if you want a louder ping, we can wire ntfy.)
 
 ## Step 5 — Dry-run and tune
 Let the morning routine run once. Open Notion, pick your three / confirm, run Re-sync, and eyeball the calendar. Tell Claude what felt off about the placement; the calendar rules get tuned from your edits. Trust it after a few clean runs.
@@ -33,7 +33,7 @@ Let the morning routine run once. Open Notion, pick your three / confirm, run Re
 ## How you use it day to day
 - **Morning:** open Notion (or read the brief), pick from the candidate menu, tweak. Run Re-sync if you changed anything.
 - **During the day:** work the three. Adjust live by editing Notion, or by chatting in Claude desktop / Claude Code on your phone.
-- **Night:** check off what got done; the rollups track the week.
+- **Night:** mark each slot Yes / Partly / No; the rollups track the week (Partly counts).
 
 ## Reminders baked into the system
 - Three big slots a day. The morning routine will refuse a fourth.

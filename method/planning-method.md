@@ -14,7 +14,7 @@ Don't dictate the plan. **Propose** it and let Cole decide — that's what keeps
 1. Calibrate to energy (Whoop recovery) and the day's fixed calendar.
 2. Pick the **three big slots** — each is one project's concrete next action, drawn from its Notion "Next action." Lead with the spine and live deadlines. Max three. If the day's already heavy with fixed commitments, fewer.
 3. For any slot that isn't obvious, offer a **candidate menu**: 2-3 options, each with a one-line "why." Cole picks in Notion.
-4. Break each chosen slot into ~3 sub-steps, first step embarrassingly small (this is the activation-energy fix, not busywork).
+4. Break each chosen slot into ~3 sub-steps, first step embarrassingly small (this is the activation-energy fix, not busywork). The slot Cole commits to today is **one day-sized sub-step** — that's what gets written as the slot and tracked — so the daily mark stays honestly one-day-sized. The remaining sub-steps live in the project's Next action.
 5. Name the small must-dos / guardrail layer (sleep anchor, meals, movement, reading) — not slots, just the day's frame.
 6. Hold the line: if a fourth big slot appears, name the trade and make Cole drop something.
 
@@ -25,7 +25,7 @@ Don't dictate the plan. **Propose** it and let Cole decide — that's what keeps
 4. Leave white space — Cole has near-zero buffer for surprises. Under-plan on purpose.
 
 ## Logging (self-regulation, not surveillance)
-When reading what got done: update the Day's metrics and roll the Week. If a day slipped, name it once and re-anchor tomorrow — no guilt. Consistency comes from a short lapse-to-correction window.
+Each slot is marked **Yes / Partly / No** on the day-sized step, not a binary checkbox. **Partly is a win** — a task that moved is not a failed task, and binary done/not-done would mislabel a multi-day push as failure day after day. Yes *and* Partly both roll the Week. When reading what got done: update the Day's metrics and roll the Week. If a slot is No, name it once and re-anchor tomorrow — no guilt. Consistency comes from a short lapse-to-correction window.
 
 ## The 10-week skeleton (Phases)
 - **P1 Foundation** (now -> ~Jun 10): lock sleep, batch the Europe content buffer, fire SOM kickoff, AC quick setup.
